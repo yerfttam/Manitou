@@ -1,5 +1,5 @@
 # Manitou Lodge — Property Map
-# Format: Short Name | Guesty ID | Guesty Booking URL
+# Format: Short Name | Listing ID | (old Guesty booking URL — ignored; booking URLs now come from NSPDM)
 # Total: 26 active properties
 # Last updated: 2026-03-22
 # Source: Guesty Open API /v1/listings (nickname field, prefix "z")

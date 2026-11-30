@@ -1,4 +1,4 @@
-name: Sync Guesty Listings
+name: Sync NSPDM Listings
 
 on:
   # Run daily at 9am Pacific (17:00 UTC)
@@ -22,11 +22,11 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Run Guesty sync
+      - name: Run NSPDM sync
         env:
-          GUESTY_CLIENT_ID: ${{ secrets.GUESTY_CLIENT_ID }}
-          GUESTY_CLIENT_SECRET: ${{ secrets.GUESTY_CLIENT_SECRET }}
-        run: python3 scripts/sync-guesty.py
+          NSPDM_CLIENT_ID: ${{ secrets.NSPDM_CLIENT_ID }}
+          NSPDM_SECRET: ${{ secrets.NSPDM_SECRET }}
+        run: python3 scripts/sync-nspdm.py
 
       - name: Commit updated listings if changed
         run: |
@@ -36,7 +36,7 @@ jobs:
           if git diff --staged --quiet; then
             echo "No changes to listings.json — skipping commit"
           else
-            git commit -m "chore: sync Guesty listings [skip ci]"
+            git commit -m "chore: sync NSPDM listings [skip ci]"
             git push
           fi
 
@@ -44,7 +44,7 @@ jobs:
         if: success()
         run: |
           curl -s \
-            -H "Title: Manitou Guesty Sync OK" \
+            -H "Title: Manitou NSPDM Sync OK" \
             -H "Tags: white_check_mark" \
             -d "Manitou listings synced successfully at $(date -u '+%Y-%m-%d %H:%M UTC')" \
             https://ntfy.sh/${{ secrets.NTFY_TOPIC }}
@@ -53,8 +53,8 @@ jobs:
         if: failure()
         run: |
           curl -s \
-            -H "Title: Manitou Guesty Sync FAILED" \
+            -H "Title: Manitou NSPDM Sync FAILED" \
             -H "Tags: x,rotating_light" \
             -H "Priority: high" \
-            -d "Manitou Guesty sync failed — check GitHub Actions for details." \
+            -d "Manitou NSPDM sync failed — check GitHub Actions for details." \
             https://ntfy.sh/${{ secrets.NTFY_TOPIC }}
