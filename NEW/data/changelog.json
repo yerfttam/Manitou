@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T15:58:23Z",
+  "generated": "2026-11-30T17:28:33Z",
   "releases": [
     {
       "version": "v1.0.0",
@@ -11,6 +11,19 @@
         {
           "type": "feat",
           "description": "initial project setup \u2014 structure, render config, CLAUDE.md"
+        }
+      ]
+    },
+    {
+      "version": "v0.6.1",
+      "date": "2026-11-30",
+      "datetime": "2026-11-30T17:27:14Z",
+      "display_date": "November 30, 2026",
+      "display_time": "5:27 PM UTC",
+      "entries": [
+        {
+          "type": "chore",
+          "description": "drop ntfy notifications; rely on GitHub failure emails"
         }
       ]
     },
