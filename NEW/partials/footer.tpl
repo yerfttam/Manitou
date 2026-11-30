@@ -23,6 +23,6 @@
     </div>
   </div>
   <div class="footer-bottom">
-    <p>Copyright &copy; 2026. All Rights Reserved &nbsp;&mdash;&nbsp; <a href="changelog.html" class="site-version">v0.6.0</a></p>
+    <p>Copyright &copy; 2026. All Rights Reserved &nbsp;&mdash;&nbsp; <a href="changelog.html" class="site-version">v0.6.1</a></p>
   </div>
 </footer>

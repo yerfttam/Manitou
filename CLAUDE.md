@@ -192,7 +192,7 @@ Every page footer displays a version string via `<span class="site-version">`.
 3. Update `Current version` below to match
 4. Lead the commit message with the version number — this is what shows in the Render deploy dashboard
 
-Current version: **v0.6.0**
+Current version: **v0.6.1**
 
 **The footer is a shared partial.** To update the version, edit ONE file only:
 ```
@@ -211,7 +211,8 @@ This version prefix appears in the Render deploy dashboard, making it easy to co
 > The notes below were written for Guesty. Since the cutover: listings sync from NSPDM (property slug
 > `manitou-lodge`) via `scripts/sync-nspdm.py` and `.github/workflows/sync-nspdm.yml`; booking links go to
 > `https://app.nspdm.com/book/manitou-lodge` (per-unit URLs come from the API's `bookingUrl`); GitHub
-> secrets are `NSPDM_CLIENT_ID`, `NSPDM_SECRET`, `NTFY_TOPIC`. Guesty URLs and IDs below are historical.
+> secrets are `NSPDM_CLIENT_ID`, `NSPDM_SECRET`. Guesty URLs and IDs below are historical.
+> Sync failures are reported by GitHub's own email (Settings → Notifications → Actions → failed workflows only); there are no success notifications. A daily check in the far-west-stays repo (`site-check.yml`) also fails, and so emails, if any of the five sites is down or its listings are stale.
 
 - **Account:** Same account as WCBNW (`app.guesty.com`)
 - **Manitou listings:** All nicknames start with `z` — WCBNW listings are filtered out
