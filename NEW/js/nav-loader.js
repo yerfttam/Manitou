@@ -50,35 +50,11 @@
 })();
 
 
-// Winter 10 offer and NSPDM visit counter (Dec 1, 2026)
-// - the counter: page views and where they came from, no cookies (NSPDM Reports, Marketing)
-// - until March 31, 2027: an offer banner, and every NSPDM booking link carries the WINTER10 code
+// NSPDM visit counter (Dec 1, 2026): page views and where they came from, no cookies (NSPDM Reports, Marketing).
+// Dec 2, 2026: the Winter 10 banner and the code on booking links came off the website; the offer is for the guests who got the email (Tim).
 (function () {
   var s = document.createElement('script');
   s.src = 'https://app.nspdm.com/t.js';
   s.async = true;
   document.head.appendChild(s);
-
-  if (new Date() >= new Date('2027-04-01T00:00:00-07:00')) return;
-
-  document.addEventListener('click', function (e) {
-    var a = e.target && e.target.closest ? e.target.closest('a[href*="app.nspdm.com/book"]') : null;
-    if (!a) return;
-    try {
-      var u = new URL(a.href);
-      if (!u.searchParams.get('promo')) { u.searchParams.set('promo', 'WINTER10'); a.href = u.toString(); }
-    } catch (err) {}
-  }, true);
-
-  function banner() {
-    if (document.querySelector('.offer-banner')) return;
-    var d = document.createElement('div');
-    d.className = 'offer-banner';
-    d.style.cssText = 'background:#1e3a34;color:#fff;text-align:center;padding:10px 16px;font:500 14px/1.45 system-ui,-apple-system,"Segoe UI",Arial,sans-serif;';
-    d.innerHTML = 'Winter 10: take 10% off our lowest rates of the year, Dec 1 to Mar 31. Code <strong>WINTER10</strong> is applied when you book here. '
-      + '<a href="https://app.nspdm.com/book/manitou-lodge?promo=WINTER10&utm_source=manitoulodge&utm_campaign=winter10_banner" style="color:#fff;text-decoration:underline;white-space:nowrap;">Book now</a>';
-    var ph = document.getElementById('site-nav-placeholder');
-    if (ph) ph.insertAdjacentElement('beforebegin', d); else document.body.insertAdjacentElement('afterbegin', d);
-  }
-  if (document.body) banner(); else document.addEventListener('DOMContentLoaded', banner);
 })();
