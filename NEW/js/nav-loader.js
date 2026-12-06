@@ -58,3 +58,22 @@
   s.async = true;
   document.head.appendChild(s);
 })();
+
+
+// Summer 2027 banner (Tim, Dec 6, 2026): from Friday, Dec 11, 2026, when summer opens to everyone, until Oct 1, 2027.
+// Manitou Lodge
+(function () {
+  var now = new Date();
+  if (now < new Date('2026-12-11T00:00:00-08:00') || now >= new Date('2027-10-01T00:00:00-07:00')) return;
+  function banner() {
+    if (document.querySelector('.offer-banner')) return;
+    var d = document.createElement('div');
+    d.className = 'offer-banner';
+    d.style.cssText = 'background:#1e3a34;color:#fff;text-align:center;padding:10px 16px;font:500 14px/1.45 system-ui,-apple-system,"Segoe UI",Arial,sans-serif;';
+    d.innerHTML = 'Summer 2027 bookings are now open at Manitou Lodge. '
+      + '<a href="https://app.nspdm.com/book/manitou-lodge?utm_source=manitoulodge&utm_campaign=summer2027_banner" style="color:#fff;text-decoration:underline;white-space:nowrap;">Book now</a>';
+    var ph = document.getElementById('site-nav-placeholder');
+    if (ph) ph.insertAdjacentElement('beforebegin', d); else document.body.insertAdjacentElement('afterbegin', d);
+  }
+  if (document.body) banner(); else document.addEventListener('DOMContentLoaded', banner);
+})();
