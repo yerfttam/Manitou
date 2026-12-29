@@ -192,7 +192,7 @@ Every page footer displays a version string via `<span class="site-version">`.
 3. Update `Current version` below to match
 4. Lead the commit message with the version number — this is what shows in the Render deploy dashboard
 
-Current version: **v0.6.1**
+Current version: **v0.6.2**
 
 **The footer is a shared partial.** To update the version, edit ONE file only:
 ```
@@ -292,3 +292,9 @@ A-Frames and Camping are placed prominently because they are the most affordable
 - Auto-deploys on push to `main`
 - Publish directory: `NEW`
 - Confirm deploys by checking the version number in any page footer
+
+## SEO basics (added v0.6.2, 2026-12-29)
+
+- `NEW/robots.txt` and `NEW/sitemap.xml` are hand-kept. **When a page is added or removed, add or remove its line in `sitemap.xml`.**
+- Every page's `<head>` has a block marked `<!-- SEO (Phase 1, Dec 2026) -->`: description (where the page had none), canonical link, Open Graph tags for link previews, and on `index.html` the business details as JSON-LD. A new page needs the same block with its own address and description.
+- `NEW/google6d407787ffc31025.html` is Google Search Console's ownership file (Tim's Google account). Do not delete it.
