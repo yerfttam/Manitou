@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T19:42:04Z",
+  "generated": "2026-12-29T18:37:31Z",
   "releases": [
     {
       "version": "v1.0.0",
@@ -11,6 +11,19 @@
         {
           "type": "feat",
           "description": "initial project setup \u2014 structure, render config, CLAUDE.md"
+        }
+      ]
+    },
+    {
+      "version": "v0.6.2",
+      "date": "2026-12-29",
+      "datetime": "2026-12-29T18:04:51Z",
+      "display_date": "December 29, 2026",
+      "display_time": "6:04 PM UTC",
+      "entries": [
+        {
+          "type": "feat",
+          "description": "SEO basics: sitemap.xml, robots.txt, page descriptions, canonical links, link-preview tags, business details for search engines, Google Search Console file"
         }
       ]
     },
