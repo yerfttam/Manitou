@@ -23,6 +23,7 @@
     </div>
   </div>
   <div class="footer-bottom">
-    <p>Copyright &copy; 2026. All Rights Reserved &nbsp;&mdash;&nbsp; <a href="changelog.html" class="site-version">v0.6.2</a></p>
+    <p>Part of <a href="https://www.farweststays.com/" style="color:inherit;text-decoration:underline;">Far West Stays</a>: places to stay on Washington's Olympic Peninsula</p>
+    <p>Copyright &copy; 2026. All Rights Reserved &nbsp;&mdash;&nbsp; <a href="changelog.html" class="site-version">v0.6.4</a></p>
   </div>
 </footer>

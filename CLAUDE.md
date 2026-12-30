@@ -192,7 +192,7 @@ Every page footer displays a version string via `<span class="site-version">`.
 3. Update `Current version` below to match
 4. Lead the commit message with the version number — this is what shows in the Render deploy dashboard
 
-Current version: **v0.6.2**
+Current version: **v0.6.4**
 
 **The footer is a shared partial.** To update the version, edit ONE file only:
 ```
@@ -298,3 +298,9 @@ A-Frames and Camping are placed prominently because they are the most affordable
 - `NEW/robots.txt` and `NEW/sitemap.xml` are hand-kept. **When a page is added or removed, add or remove its line in `sitemap.xml`.**
 - Every page's `<head>` has a block marked `<!-- SEO (Phase 1, Dec 2026) -->`: description (where the page had none), canonical link, Open Graph tags for link previews, and on `index.html` the business details as JSON-LD. A new page needs the same block with its own address and description.
 - `NEW/google6d407787ffc31025.html` is Google Search Console's ownership file (Tim's Google account). Do not delete it.
+
+## Guide pages and old addresses (added v0.6.4, 2026-12-30)
+
+- Three guide pages live in their own folders so they answer at the old site's addresses, which Google still knows: `NEW/marymere-falls/`, `NEW/olympic-discovery-trail/`, `NEW/best-tidepooling-beaches-olympic-peninsula/` (each an `index.html`). They carry `<base href="/">` so the shared nav, footer, fonts and links work from a subfolder. A new guide needs the same line, a link from the Guides section of `about.html`, and a line in `sitemap.xml`.
+- `NEW/blog/index.html` is a redirect stub (old blog address) to `about.html`. Do not delete it.
+- Facts in the guides (distances, trail lengths, park rules) were checked against the National Park Service and Washington Trails Association on 2026-12-30.
