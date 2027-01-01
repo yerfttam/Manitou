@@ -11,6 +11,7 @@
       </ul>
       <ul>
         <li><a href="policies.html">Policies</a></li>
+        <li><a href="faq.html">Guest Questions</a></li>
         <li><a href="specials.html">Specials</a></li>
         <li><a href="contact.html">Contact</a></li>
       </ul>
@@ -24,6 +25,6 @@
   </div>
   <div class="footer-bottom">
     <p>Part of <a href="https://www.farweststays.com/" style="color:inherit;text-decoration:underline;">Far West Stays</a>: places to stay on Washington's Olympic Peninsula</p>
-    <p>Copyright &copy; 2026. All Rights Reserved &nbsp;&mdash;&nbsp; <a href="changelog.html" class="site-version">v0.6.4</a></p>
+    <p>Copyright &copy; 2026. All Rights Reserved &nbsp;&mdash;&nbsp; <a href="changelog.html" class="site-version">v0.6.5</a></p>
   </div>
 </footer>

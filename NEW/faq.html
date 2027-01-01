@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Guest Questions: Bathrooms, Dogs, Check-In, Campfires — Manitou Lodge</title>
+  <!-- SEO (Phase 1, Dec 2026) -->
+  <meta name="description" content="Answers to what guests ask most before a stay at Manitou Lodge in Forks: private bathrooms, dogs, check-in, kitchens, Wi-Fi, campfires, bedding and how far the beaches are." />
+  <link rel="canonical" href="https://manitoulodge.com/faq.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Manitou Lodge" />
+  <meta property="og:title" content="Guest Questions: Bathrooms, Dogs, Check-In, Campfires — Manitou Lodge" />
+  <meta property="og:description" content="Answers to what guests ask most before a stay at Manitou Lodge in Forks: private bathrooms, dogs, check-in, kitchens, Wi-Fi, campfires, bedding and how far the beaches are." />
+  <meta property="og:url" content="https://manitoulodge.com/faq.html" />
+  <meta property="og:image" content="https://manitoulodge.com/images/hero-bg.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <style>
+    @font-face {
+      font-family: 'NativeRecordSerif';
+      src: url('fonts/native_record_serif-webfont.woff2') format('woff2'),
+           url('fonts/native_record_serif-webfont.woff') format('woff');
+      font-weight: normal; font-style: normal;
+    }
+    @font-face {
+      font-family: 'NativeRecordScript';
+      src: url('fonts/native_record_script-webfont.woff2') format('woff2'),
+           url('fonts/native_record_script-webfont.woff') format('woff');
+      font-weight: normal; font-style: normal;
+    }
+    @font-face {
+      font-family: 'NativeRecordSans';
+      src: url('fonts/native_record_sans-webfont.woff2') format('woff2'),
+           url('fonts/native_record_sans-webfont.woff') format('woff');
+      font-weight: normal; font-style: normal;
+    }
+
+    :root {
+      --green:       #3a4a24;
+      --green-dark:  #373f2e;
+      --amber:       #c4822a;
+      --cream:       #ddd9bc;
+      --cream-light: #e4dfb5;
+      --olive:       #8a8153;
+      --white:       #ffffff;
+      --text-dark:   #2d2a1e;
+      --text-mid:    #4a4535;
+      --nav-h:       72px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: Georgia, serif; font-size: 16px; color: var(--text-dark); background: var(--cream-light); overflow-x: hidden; }
+    a { text-decoration: none; color: inherit; }
+
+    /* Nav */
+    #site-nav { position: fixed; top: 0; left: 0; right: 0; z-index: 1000; background: var(--green-dark); height: var(--nav-h); }
+    .nav-inner { max-width: 1280px; margin: 0 auto; height: 100%; padding: 0 2rem; display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; }
+    .nav-links { display: flex; align-items: center; gap: 2rem; list-style: none; }
+    .nav-left { justify-content: flex-start; }
+    .nav-right { justify-content: flex-end; }
+    .nav-links a { font-family: 'NativeRecordSans', sans-serif; font-size: 0.7rem; letter-spacing: 0.18em; text-transform: uppercase; color: rgba(255,255,255,0.75); transition: color 0.2s; }
+    .nav-links a:hover, .nav-links a.active { color: var(--white); }
+    .nav-book-btn { background: var(--amber) !important; color: var(--green-dark) !important; padding: 0.5rem 1.25rem !important; font-size: 0.7rem !important; letter-spacing: 0.15em !important; opacity: 1 !important; border-radius: 6px !important; }
+    .nav-book-btn:hover { background: #b8832e !important; }
+    .nav-logo { display: flex; justify-content: center; }
+    .nav-logo img { height: 64px; width: auto; }
+    .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; background: none; border: none; padding: 4px; }
+    .hamburger span { display: block; width: 24px; height: 2px; background: var(--white); }
+    .mobile-menu { display: none; position: fixed; top: var(--nav-h); left: 0; right: 0; background: var(--green-dark); z-index: 999; padding: 1.5rem 2rem; flex-direction: column; gap: 0.75rem; }
+    .mobile-menu.open { display: flex; }
+    .mobile-menu a { font-family: 'NativeRecordSans', sans-serif; font-size: 0.8rem; letter-spacing: 0.15em; text-transform: uppercase; color: rgba(255,255,255,0.8); padding: 0.6rem 0; border-bottom: 1px solid rgba(255,255,255,0.08); }
+    .mobile-menu .mob-book { margin-top: 0.5rem; text-align: center; background: var(--amber); color: var(--white) !important; padding: 0.75rem !important; border-bottom: none !important; }
+
+    /* Page Header */
+    .page-header {
+      background: var(--green-dark);
+      padding-top: calc(var(--nav-h) + 4rem);
+      padding-bottom: 4rem;
+      text-align: center;
+    }
+    .page-header-label { font-family: 'NativeRecordScript', cursive; font-size: 1.3rem; color: var(--amber); display: block; margin-bottom: 0.5rem; }
+    .page-header-title { font-family: 'NativeRecordSans', sans-serif; font-size: clamp(2rem, 4vw, 3rem); text-transform: uppercase; letter-spacing: 0.05em; color: var(--cream); }
+    .page-header-sub { margin-top: 1rem; font-size: 0.9rem; color: rgba(221,217,188,0.7); letter-spacing: 0.05em; }
+
+    /* Content */
+    .content-wrap { max-width: 860px; margin: 0 auto; padding: 5rem 2rem; }
+
+    .policy-section { margin-bottom: 4rem; }
+    .policy-section:last-child { margin-bottom: 0; }
+
+    .section-label { font-family: 'NativeRecordScript', cursive; font-size: 1.2rem; color: var(--amber); display: block; margin-bottom: 0.4rem; }
+    .section-heading { font-family: 'NativeRecordSans', sans-serif; font-size: 1.1rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--text-dark); margin-bottom: 1.25rem; padding-bottom: 0.75rem; border-bottom: 1px solid rgba(58,74,36,0.2); }
+
+    .body-text { font-size: 0.92rem; line-height: 1.8; color: var(--text-mid); margin-bottom: 0.9rem; }
+    .body-text:last-child { margin-bottom: 0; }
+
+    .policy-list { list-style: none; margin: 0.75rem 0; }
+    .policy-list li { font-size: 0.92rem; line-height: 1.75; color: var(--text-mid); padding: 0.4rem 0 0.4rem 1.5rem; position: relative; border-bottom: 1px solid rgba(58,74,36,0.08); }
+    .policy-list li:last-child { border-bottom: none; }
+    .policy-list li::before { content: '—'; position: absolute; left: 0; color: var(--amber); }
+
+    .highlight-box {
+      background: var(--cream);
+      border-left: 3px solid var(--amber);
+      padding: 1.25rem 1.5rem;
+      margin: 1.5rem 0;
+      border-radius: 0 4px 4px 0;
+    }
+    .highlight-box p { font-size: 0.9rem; line-height: 1.7; color: var(--text-mid); }
+    .highlight-box p + p { margin-top: 0.5rem; }
+
+    .rate-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 1rem; margin-top: 1rem; }
+    .rate-item { background: var(--cream); padding: 1.25rem 1.5rem; border-radius: 8px; }
+    .rate-label { font-family: 'NativeRecordSans', sans-serif; font-size: 0.65rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--text-mid); margin-bottom: 0.3rem; }
+    .rate-value { font-size: 1rem; color: var(--text-dark); }
+
+    .divider { border: none; border-top: 1px solid rgba(58,74,36,0.15); margin: 3.5rem 0; }
+
+    .contact-cta { background: var(--green-dark); border-radius: 12px; padding: 2.5rem 2rem; text-align: center; margin-top: 4rem; }
+    .contact-cta p { color: rgba(221,217,188,0.8); font-size: 0.9rem; line-height: 1.7; margin-bottom: 1.25rem; }
+    .contact-cta a.phone { font-family: 'NativeRecordSans', sans-serif; font-size: 1.1rem; letter-spacing: 0.05em; color: var(--amber); }
+
+    @media (max-width: 768px) {
+      .nav-links { display: none; }
+      .hamburger { display: flex; }
+      .nav-inner { display: flex; justify-content: space-between; align-items: center; }
+    }
+    @media (max-width: 480px) {
+      .content-wrap { padding: 3rem 1.25rem; }
+    }
+
+    /* ── Footer ────────────────────────────────────────── */
+    #site-footer { background: var(--green-dark); padding: 4rem 2rem 2rem; color: rgba(221,217,188,0.65); }
+    .footer-inner { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: auto 1fr auto; gap: 4rem; align-items: start; margin-bottom: 3rem; }
+    .footer-brand img.footer-logo { height: 110px; width: auto; }
+    .footer-nav { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem 3rem; }
+    .footer-nav ul { list-style: none; }
+    .footer-nav ul li { margin-bottom: 0.65rem; }
+    .footer-nav ul li a { font-family: 'NativeRecordSans', sans-serif; font-size: 0.82rem; color: rgba(221,217,188,0.6); transition: color 0.2s; }
+    .footer-nav ul li a:hover { color: var(--cream); }
+    .footer-contact h4 { font-family: 'NativeRecordSans', sans-serif; font-size: 0.62rem; letter-spacing: 0.25em; text-transform: uppercase; color: var(--amber); margin-bottom: 1rem; }
+    .footer-contact p { font-size: 0.85rem; line-height: 1.8; color: rgba(221,217,188,0.7); margin-bottom: 0.5rem; }
+    .footer-contact a { color: rgba(221,217,188,0.7); transition: color 0.2s; }
+    .footer-contact a:hover { color: var(--cream); }
+    .footer-bottom { max-width: 1100px; margin: 0 auto; padding-top: 1.5rem; border-top: 1px solid rgba(221,217,188,0.15); text-align: center; font-family: 'NativeRecordSans', sans-serif; font-size: 0.72rem; color: rgba(221,217,188,0.35); }
+    .site-version { font-size: 0.6rem; opacity: 0.6; }
+    @media (max-width: 1024px) { .footer-inner { grid-template-columns: 1fr; gap: 2rem; } .footer-brand { display: none; } }
+    @media (max-width: 768px) { .footer-nav { grid-template-columns: 1fr; } }
+  </style>
+
+  <style>
+    .faq-item { margin: 0 0 2.2rem; }
+    .faq-item h2 { font-size: 1.2rem; line-height: 1.35; margin: 0 0 0.55rem; text-transform: none; letter-spacing: 0; }
+    .faq-item p { margin: 0; line-height: 1.75; }
+    .faq-item a { text-decoration: underline; }
+    .faq-note { margin-top: 3rem; font-style: italic; }
+  </style>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can we check in early or check out late?", "acceptedAnswer": {"@type": "Answer", "text": "We cannot offer early check-in or late check-out, because housekeeping needs the time between guests, especially in summer. Check-in and check-out times are on our Policies page."}}, {"@type": "Question", "name": "Does my room have a private bathroom?", "acceptedAnswer": {"@type": "Answer", "text": "Rooms in the lodge have their own private bathroom. Some of the rustic cabins use a portable toilet instead. Campers and A-frame guests share the campground facilities: a flush toilet, portable toilets and two hot showers. Each listing on the Accommodations page says what that unit has."}}, {"@type": "Question", "name": "Can I bring my dog?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, with advance notice. The pet fee is $35 per stay, per pet. Pets are welcome in the Lodge Rooms (except Sacagawea), Cottage Rooms, Rustic Cabins and Tent Sites. They are not allowed in the lodge great room and may not be left unattended, even in a crate."}}, {"@type": "Question", "name": "Is there a kitchen, a fridge or coffee?", "acceptedAnswer": {"@type": "Answer", "text": "There is no guest kitchen in the lodge. Rooms have a mini fridge, a microwave and a Keurig coffee machine with regular and decaf pods. Outside there are fire pits with grills for cooking."}}, {"@type": "Question", "name": "Where should we eat?", "acceptedAnswer": {"@type": "Answer", "text": "Forks is about 15 minutes away and has several restaurants and a grocery store. There is also a burger place about five minutes from the lodge. The lodge does not serve food."}}, {"@type": "Question", "name": "Is there Wi-Fi?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The lodge has Wi-Fi and guests use it for video calls, but internet on this side of the peninsula is not as fast as in a city."}}, {"@type": "Question", "name": "Is there power and drinking water at the campsites and A-frames?", "acceptedAnswer": {"@type": "Answer", "text": "The A-frames and tent sites have no electricity. The A-frames are camping shelters with two camping mats inside. Drinking water is available at the shower house, at the shower by the campsites and next to the lodge. All of it is safe to drink."}}, {"@type": "Question", "name": "Are campfires allowed?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, in our fire rings, unless the county has declared a fire ban. During a full ban there are no wood or charcoal fires, and a propane stove is the way to cook. We post a notice at the showers and toilets when a ban starts."}}, {"@type": "Question", "name": "Do we need to bring bedding and towels?", "acceptedAnswer": {"@type": "Answer", "text": "Not for the lodge rooms, cottage rooms or cabins: bed linens are provided. For the A-frames and tent sites, bring your own sleeping bags, bedding and towels."}}, {"@type": "Question", "name": "How far are you from Rialto Beach, La Push and the Hoh Rainforest?", "acceptedAnswer": {"@type": "Answer", "text": "Rialto Beach is 3 miles away and La Push is 9. The Hoh Rainforest is about 40 miles. Forks is about 15 minutes by car. See our guides to the best tidepooling beaches and Marymere Falls."}}]}</script>
+</head>
+<body>
+  <div id="site-nav-placeholder"></div>
+  <script src="js/nav-loader.js" defer></script>
+  <header class="page-header">
+    <span class="page-header-label">Before You Come</span>
+    <h1 class="page-header-title">Guest Questions</h1>
+    <p class="page-header-sub">What guests ask us most, answered in one place</p>
+  </header>
+  <main class="content-wrap">
+      <div class="faq-item">
+        <h2>Can we check in early or check out late?</h2>
+        <p>We cannot offer early check-in or late check-out, because housekeeping needs the time between guests, especially in summer. Check-in and check-out times are on our <a href="policies.html">Policies</a> page.</p>
+      </div>
+      <div class="faq-item">
+        <h2>Does my room have a private bathroom?</h2>
+        <p>Rooms in the lodge have their own private bathroom. Some of the rustic cabins use a portable toilet instead. Campers and A-frame guests share the campground facilities: a flush toilet, portable toilets and two hot showers. Each listing on the <a href="accommodations.html">Accommodations</a> page says what that unit has.</p>
+      </div>
+      <div class="faq-item">
+        <h2>Can I bring my dog?</h2>
+        <p>Yes, with advance notice. The pet fee is $35 per stay, per pet. Pets are welcome in the Lodge Rooms (except Sacagawea), Cottage Rooms, Rustic Cabins and Tent Sites. They are not allowed in the lodge great room and may not be left unattended, even in a crate.</p>
+      </div>
+      <div class="faq-item">
+        <h2>Is there a kitchen, a fridge or coffee?</h2>
+        <p>There is no guest kitchen in the lodge. Rooms have a mini fridge, a microwave and a Keurig coffee machine with regular and decaf pods. Outside there are fire pits with grills for cooking.</p>
+      </div>
+      <div class="faq-item">
+        <h2>Where should we eat?</h2>
+        <p>Forks is about 15 minutes away and has several restaurants and a grocery store. There is also a burger place about five minutes from the lodge. The lodge does not serve food.</p>
+      </div>
+      <div class="faq-item">
+        <h2>Is there Wi-Fi?</h2>
+        <p>Yes. The lodge has Wi-Fi and guests use it for video calls, but internet on this side of the peninsula is not as fast as in a city.</p>
+      </div>
+      <div class="faq-item">
+        <h2>Is there power and drinking water at the campsites and A-frames?</h2>
+        <p>The A-frames and tent sites have no electricity. The A-frames are camping shelters with two camping mats inside. Drinking water is available at the shower house, at the shower by the campsites and next to the lodge. All of it is safe to drink.</p>
+      </div>
+      <div class="faq-item">
+        <h2>Are campfires allowed?</h2>
+        <p>Yes, in our fire rings, unless the county has declared a fire ban. During a full ban there are no wood or charcoal fires, and a propane stove is the way to cook. We post a notice at the showers and toilets when a ban starts.</p>
+      </div>
+      <div class="faq-item">
+        <h2>Do we need to bring bedding and towels?</h2>
+        <p>Not for the lodge rooms, cottage rooms or cabins: bed linens are provided. For the A-frames and tent sites, bring your own sleeping bags, bedding and towels.</p>
+      </div>
+      <div class="faq-item">
+        <h2>How far are you from Rialto Beach, La Push and the Hoh Rainforest?</h2>
+        <p>Rialto Beach is 3 miles away and La Push is 9. The Hoh Rainforest is about 40 miles. Forks is about 15 minutes by car. See our guides to the <a href="best-tidepooling-beaches-olympic-peninsula/">best tidepooling beaches</a> and <a href="marymere-falls/">Marymere Falls</a>.</p>
+      </div>
+      <p class="faq-note">Something we did not cover? <a href="contact.html">Ask us</a> and we will answer.</p>
+  </main>
+
+  <div id="site-footer-placeholder"></div>
+  <script src="js/footer-loader.js" defer></script>
+</body>
+</html>

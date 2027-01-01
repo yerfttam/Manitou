@@ -192,7 +192,7 @@ Every page footer displays a version string via `<span class="site-version">`.
 3. Update `Current version` below to match
 4. Lead the commit message with the version number — this is what shows in the Render deploy dashboard
 
-Current version: **v0.6.4**
+Current version: **v0.6.5**
 
 **The footer is a shared partial.** To update the version, edit ONE file only:
 ```
@@ -304,3 +304,8 @@ A-Frames and Camping are placed prominently because they are the most affordable
 - Three guide pages live in their own folders so they answer at the old site's addresses, which Google still knows: `NEW/marymere-falls/`, `NEW/olympic-discovery-trail/`, `NEW/best-tidepooling-beaches-olympic-peninsula/` (each an `index.html`). They carry `<base href="/">` so the shared nav, footer, fonts and links work from a subfolder. A new guide needs the same line, a link from the Guides section of `about.html`, and a line in `sitemap.xml`.
 - `NEW/blog/index.html` is a redirect stub (old blog address) to `about.html`. Do not delete it.
 - Facts in the guides (distances, trail lengths, park rules) were checked against the National Park Service and Washington Trails Association on 2026-12-30.
+
+## Guest Questions page (added v0.6.5, 2026-12-30)
+
+- `NEW/faq.html` answers the questions guests asked most in several years of messages (the list is in NSPDM's marketing app, Guest questions). It is linked from the footer and listed in `sitemap.xml`, and carries the questions as FAQPage JSON-LD in its `<head>`: when an answer changes, change it in both places.
+- Answers were written from staff's own past replies to guests, the Policies page and the listing details, not invented. If a policy changes (check-in time, pet fee, firewood, showers), update this page too.
